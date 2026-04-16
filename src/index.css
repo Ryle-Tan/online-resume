@@ -1,0 +1,57 @@
+:root {
+  --font-text: "Avenir Next", "Neue Haas Unica", "Helvetica Neue", sans-serif;
+  --font-display: "Avenir Next", "Neue Haas Grotesk Display Pro", "Helvetica Neue", sans-serif;
+  --font-mono: "SFMono-Regular", "IBM Plex Mono", "Consolas", monospace;
+  --surface: #f5f2ed;
+  --surface-soft: #f1ede7;
+  --line: rgba(17, 17, 17, 0.1);
+  --line-soft: rgba(17, 17, 17, 0.07);
+  --ink: #111111;
+  --copy: #494540;
+  --muted: #7a746d;
+  --muted-strong: #2f2c28;
+  font-family: var(--font-text);
+  line-height: 1.5;
+  font-weight: 450;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top, #e2ddd7 0%, #d5d0ca 44%, #cecac4 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
