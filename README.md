@@ -1,16 +1,59 @@
-# React + Vite
+# Interactive Online Resume
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive personal resume and portfolio website built with React and Vite. The site presents my education, technical skills, leadership experience, ongoing learning, and selected software projects in an interactive, easy-to-navigate format.
 
-Currently, two official plugins are available:
+## Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View the deployed portfolio](https://online-resume-tawny-phi.vercel.app/)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive single-page portfolio layout
+- Smooth navigation between resume sections
+- Scroll-based reveal animations using the Intersection Observer API
+- Interactive project selector with project previews
+- Education, training, skills, leadership, and contact sections
+- Accessible links and descriptive image alternative text
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- Vite
+- CSS
+- Vercel
+
+## Running the Project Locally
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/Ryle-Tan/online-resume.git
+cd online-resume
+npm install
+npm run dev
+```
+
+Open the local address displayed by Vite in your browser.
+
+## Available Commands
+
+```bash
+npm run dev      # Start the development server
+npm run build    # Create a production build
+npm run lint     # Run ESLint
+npm run preview  # Preview the production build locally
+```
+
+## What I Practiced
+
+This project helped me practice structuring a React application, managing interactive state, creating reusable content sections, implementing smooth scrolling and reveal effects, building a responsive interface, and deploying a frontend project through Vercel.
+
+## Project Type
+
+This is an academic personal project created as an online resume and portfolio.
